@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <h1> ToDo List</h1>
+        <div class="input-section">
+            <input type="text" id="taskInput" placeholder="Добавить новую задачу...">
+            <button id="addTaskBtn">Добавить</button>
+        </div>
+        
+        <div class="filter-section">
+            <button id="filterAll" class="filter-btn active">Все</button>
+            <button id="filterCompleted" class="filter-btn">Выполненные</button>
+            <button id="filterUncompleted" class="filter-btn">Активные</button>
+        </div>
+        
+        <ul id="taskList"></ul>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
+
+
+
